@@ -1,0 +1,49 @@
+name: Epic
+description: A large body of work, broken down into smaller tasks
+title: "[Epic]: "
+labels: ["epic"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An epic is a large body of work that can be broken down into smaller tasks.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What is the objective of this epic?
+      placeholder: A clear description of what this epic should achieve.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is in scope, and what is explicitly out of scope?
+      placeholder: |
+        In scope:
+        - ...
+
+        Out of scope:
+        - ...
+  - type: textarea
+    id: success
+    attributes:
+      label: Success criteria
+      description: How do we know this epic is done?
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Related tasks
+      description: Link to the tasks that belong to this epic.
+      placeholder: |
+        - #1
+        - #2
+  - type: textarea
+    id: risks
+    attributes:
+      label: Dependencies and risks
+      description: Anything that could block or delay this epic?
